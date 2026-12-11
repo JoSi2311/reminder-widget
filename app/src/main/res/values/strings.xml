@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Erinnerungs-Kreis</string>
+    <string name="widget_description">Roter Kreis, wird per Tippen grün. Um 4 Uhr wieder rot.</string>
+    <string name="state_red">Rot – nicht erledigt</string>
+    <string name="state_green">Grün – erledigt</string>
+</resources>

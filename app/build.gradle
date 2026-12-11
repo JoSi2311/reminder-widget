@@ -1,0 +1,37 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'de.sigel.reminderwidget'
+    compileSdk 33
+
+    defaultConfig {
+        applicationId 'de.sigel.reminderwidget'
+        minSdk 26
+        targetSdk 33
+        versionCode 1
+        versionName '1.0'
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            // Signiert mit dem Debug-Schlüssel, damit die APK direkt installierbar ist.
+            signingConfig signingConfigs.debug
+        }
+    }
+
+    // Keine von Google verschlüsselten Abhängigkeits-Metadaten in die APK schreiben.
+    dependenciesInfo {
+        includeInApk = false
+        includeInBundle = false
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+}
+
+// Keine Abhängigkeiten: weder AndroidX noch Google Play Services.
