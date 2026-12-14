@@ -13,7 +13,7 @@ public class CircleWidgetProvider extends AppWidgetProvider {
         if (CircleState.ACTION_TOGGLE.equals(action)) {
             CircleState.toggle(context);
             CircleState.refreshAll(context);
-        } else if (CircleState.ACTION_RESET_ALARM.equals(action)) {
+        } else if (CircleState.ACTION_ALARM.equals(action)) {
             CircleState.refreshAll(context);
         } else {
             super.onReceive(context, intent);
